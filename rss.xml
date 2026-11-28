@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AI Pulssi</title>
+    <link>https://jukakoski.github.io/ai-pulssi/</link>
+    <atom:link href="https://jukakoski.github.io/ai-pulssi/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Sanna ja Mikko keskustelevat tekoälystä, tietosuojasta, tietoturvasta ja ohjelmistoarkkitehtuurista käytännön esimerkkien kautta. Juontajien äänet ja sarjan musiikki on tuotettu tekoälyllä.</description>
+    <language>fi</language>
+    <lastBuildDate>Sat, 28 Nov 2026 09:41:39 +0000</lastBuildDate>
+    <itunes:author>AI Pulssi</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://jukakoski.github.io/ai-pulssi/ai-pulssi-kansi.jpg" />
+    <image>
+      <url>https://jukakoski.github.io/ai-pulssi/ai-pulssi-kansi.jpg</url>
+      <title>AI Pulssi</title>
+      <link>https://jukakoski.github.io/ai-pulssi/</link>
+    </image>
+    <item>
+      <title>Kaksi varaajaa samalla ovella – Vaikutusvahti tietosuojatyöpajassa</title>
+      <link>https://jukakoski.github.io/ai-pulssi/#jakso-1</link>
+      <description>Juontajien äänet ja musiikki on tuotettu tekoälyllä. Sanna ja Mikko selvittävät kuvitteellista tilavarausriitaa. He käyvät läpi tietosuojan vaikutustenarvioinnin, kokeilevat Vaikutusvahtia työpajassa ja kysyvät, millainen näyttö riittää ihmiselle, joka päättää käsittelyn jatkosta.</description>
+      <guid isPermaLink="false">11b8cb03-6310-56f6-9097-facce28767ad</guid>
+      <pubDate>Sat, 28 Nov 2026 09:41:39 +0000</pubDate>
+      <enclosure url="https://jukakoski.github.io/ai-pulssi/01-kaksi-varaajaa-samalla-ovella.mp3" length="31944120" type="audio/mpeg" />
+      <itunes:duration>1331</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+    </item>
+  </channel>
+</rss>
